@@ -3,3 +3,4 @@
 .view #portrait{width:min(86%,420px);max-height:68%;object-fit:contain;image-rendering:auto}
 
 .view #portrait{border:0;box-shadow:none;border-radius:0;width:95%;max-height:78%;object-fit:contain}
+.view{background:#101b29;justify-content:flex-end;gap:6px;padding-bottom:8px}.scene{position:absolute;inset:0 0 100px;background:url('../assets/balie-leeg.png') center/100% 100% no-repeat;overflow:hidden}.view .scene #portrait{position:absolute;left:50%;bottom:36%;transform:translateX(-50%);width:70%;height:62%;max-height:none;object-fit:contain;object-position:center bottom;z-index:1}.counter{position:absolute;inset:59% 0 0;background:url('../assets/balie-leeg.png') center bottom/100% 243.9024% no-repeat;z-index:2;pointer-events:none}.view .logo,.view .tag{z-index:3}.view #status,.view #start,.view small{position:relative;z-index:3}.view small{font-size:11px}@media(max-width:700px){.scene{bottom:75px}.view .scene #portrait{height:65%}}
