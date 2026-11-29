@@ -1,0 +1,160 @@
+[
+  [
+    "room",
+    "Welkom",
+    "Vandaag ben jij de eerstelijns ICT-medewerker. Je helpt gebruikers, registreert meldingen en zoekt oplossingen.",
+    "Bekijk rustig je werkplek.",
+    null
+  ],
+  [
+    "room",
+    "Telefonie en e-mail",
+    "Op de linkermonitor komen telefoongesprekken en e-mails binnen. Vraag wie de melder is en wat er precies misgaat.",
+    "Begroet de gebruiker en vraag door.",
+    [
+      20,
+      42,
+      30,
+      27
+    ]
+  ],
+  [
+    "room",
+    "Headset",
+    "Met de headset luister je naar de gebruiker en voer je gesprekken.",
+    "Controleer je geluid voordat je begint.",
+    [
+      7,
+      54,
+      13,
+      29
+    ]
+  ],
+  [
+    "room",
+    "TOPdesk",
+    "Op de rechtermonitor registreer en volg je tickets. Noteer de hulpvraag, impact en uitgevoerde acties.",
+    "Houd het ticket actueel.",
+    [
+      50.8,
+      43,
+      28.8,
+      26
+    ]
+  ],
+  [
+    "room",
+    "SLA-map",
+    "Hier vind je afspraken over dienstverlening, prioriteiten en escalatie. Spelcomputers en reparaties aan privéapparatuur vallen buiten de dienstverlening.",
+    "Raadpleeg de SLA voordat je een beslissing neemt.",
+    [
+      80.5,
+      72,
+      19,
+      17
+    ]
+  ],
+  [
+    "room",
+    "Kladblok",
+    "Gebruik het gele kladblok voor tijdelijke aantekeningen. Hetzelfde kladblok is ook via de bovenbalk beschikbaar.",
+    "Zet belangrijke bevindingen uiteindelijk in TOPdesk.",
+    [
+      68.5,
+      73,
+      17,
+      17
+    ]
+  ],
+  [
+    "room",
+    "AAdrie",
+    "AAdrie helpt in de tweede lijn met hardware, netwerken, servers en technische storingen.",
+    "Stuur een volledig ticket door als je hulp nodig hebt.",
+    [
+      25,
+      22,
+      15,
+      20
+    ]
+  ],
+  [
+    "room",
+    "sAArtje",
+    "sAArtje helpt met software, accounts, Microsoft 365 en applicatieproblemen.",
+    "Controleer de juiste behandelaar in de SLA.",
+    [
+      61,
+      22,
+      14,
+      20
+    ]
+  ],
+  [
+    "room",
+    "Overzichtsmonitoren",
+    "Hier zie je netwerkbelasting, internetverkeer, serverstatus en beschikbaarheid.",
+    "Onderzoek of meerdere meldingen dezelfde oorzaak hebben.",
+    [
+      28,
+      0,
+      45,
+      35
+    ]
+  ],
+  [
+    "room",
+    "Servicebalie",
+    "Via de balie ontvang je bezoekers. Groen betekent dat er niemand wacht; rood betekent dat er een bezoeker is.",
+    "Ga naar de balie wanneer er iemand wacht.",
+    [
+      80.5,
+      33,
+      19.4,
+      25
+    ]
+  ],
+  [
+    "desk",
+    "Bezoeker ontvangen",
+    "Hier staat de bezoeker tegenover je. Vraag welk apparaat het betreft en wat het probleem is.",
+    "Controleer of het apparaat onder de SLA valt.",
+    [
+      39,
+      12,
+      25,
+      44
+    ]
+  ],
+  [
+    "desk",
+    "Barcodescanner",
+    "Met de scanner identificeer je het aangeboden apparaat.",
+    "Controleer het inventarisnummer en koppel het juiste apparaat.",
+    [
+      87,
+      42,
+      13,
+      31
+    ]
+  ],
+  [
+    "desk",
+    "Laptop op de balie",
+    "Via de laptop werk je met tickets en het apparatuurregister. Leg ook de uitkomst van het gesprek vast.",
+    "Geef een terugkoppeling voordat de bezoeker vertrekt.",
+    [
+      8,
+      40,
+      31,
+      38
+    ]
+  ],
+  [
+    "room",
+    "Klaar voor je dienst",
+    "Je kent nu de werkplek en de servicebalie. Kies straks de oefenmodus of zelfstandige modus.",
+    "Je krijgt eerst drie minuten om je te oriënteren.",
+    null
+  ]
+]
