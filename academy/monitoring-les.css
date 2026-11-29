@@ -1,0 +1,93 @@
+/* Alleen de monitoringles; de goedgekeurde huisstijl blijft centraal staan. */
+article[data-lesson="5"] #content { font-size: clamp(15px, 1.7vw, 19px); }
+article[data-lesson="5"] h1 { font-size: clamp(22px, 2.65vw, 31px); }
+.monitor-lesson {
+  display: grid;
+  grid-template-columns: minmax(0, 1.08fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 18px;
+  min-height: 100%;
+}
+.monitor-copy, .monitor-visuals { min-width: 0; }
+.monitor-copy p { margin: 0 0 10px; line-height: 1.4; }
+.monitor-copy p:last-child { margin-bottom: 0; }
+.monitor-copy strong, .monitor-text strong { color: #fff1df; }
+.monitor-copy blockquote {
+  margin: 9px 0;
+  padding: 9px 11px;
+  border-left: 3px solid #ff9a36;
+  border-radius: 0 7px 7px 0;
+  background: #101c3866;
+  line-height: 1.4;
+}
+.monitor-visuals { display: grid; gap: 12px; align-content: center; }
+.monitor-figure { min-width: 0; margin: 0; text-align: center; }
+.monitor-shot {
+  display: block;
+  width: 100%;
+  padding: 0;
+  overflow: hidden;
+  line-height: 0;
+  cursor: zoom-in;
+  border: 1px solid #38e8ff;
+  border-radius: 8px;
+  background: #0e1b29;
+}
+.monitor-shot:focus-visible { outline: 3px solid #ff9a36; outline-offset: 3px; }
+.monitor-crop {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: min(33vh, 260px);
+}
+.monitor-figure figcaption { font-size: 12px; line-height: 1.25; margin-top: 5px; color: #d8f5ff; }
+.monitor-small-visual .monitor-figure { width: 132px; justify-self: center; }
+.monitor-text { max-width: 78ch; }
+.monitor-text p { margin: 5px 0 10px; }
+.monitor-text li { margin: 6px 0; line-height: 1.4; }
+.monitor-text ol, .monitor-text ul { margin: 8px 0; padding-left: 24px; }
+.monitor-question p { margin: 5px 0 8px; }
+article[data-lesson="5"] .choices { gap: 7px; margin: 8px 0; }
+article[data-lesson="5"] .choices button { line-height: 1.25; padding: 7px 10px; }
+article[data-lesson="5"] .feedback { padding: 8px 10px; line-height: 1.3; }
+.monitor-zoom-dialog {
+  max-width: 96vw;
+  max-height: 94vh;
+  padding: 12px;
+  color: #fff;
+  background: #101c38;
+  border: 1px solid #38e8ff;
+  border-radius: 10px;
+  box-shadow: 0 0 24px #0008;
+}
+.monitor-zoom-dialog::backdrop { background: #000b; }
+.monitor-zoom-dialog > button { display: block; margin: 0 0 10px auto; }
+.monitor-zoom-dialog .monitor-crop { width: 90vw; height: auto; max-height: calc(90vh - 85px); }
+@media (max-height: 550px) {
+  article[data-lesson="5"] #content { font-size: 16px; }
+  article[data-lesson="5"] h1 { font-size: 24px; }
+  .monitor-lesson { gap: 14px; }
+  .monitor-copy p { margin-bottom: 8px; line-height: 1.35; }
+  .monitor-copy blockquote { margin: 7px 0; padding: 7px 9px; line-height: 1.35; }
+  .monitor-visuals { gap: 10px; }
+  .monitor-crop { max-height: 170px; }
+  .monitor-figure figcaption { font-size: 11px; }
+  .monitor-text p, .monitor-text li { line-height: 1.35; }
+}
+@media (max-width: 720px) {
+  .monitor-lesson { grid-template-columns: 1fr; align-content: start; gap: 10px; }
+  .monitor-visuals { max-width: 480px; width: 100%; margin: 0 auto; }
+  .monitor-small-visual .monitor-figure { width: 95px; }
+}
+
+/* Wide illustrations keep the table and topology readable within the lesson panel. */
+.monitor-wide { grid-template-columns: 1fr; align-content: center; gap: 10px; }
+.monitor-wide .monitor-copy p { margin-bottom: 6px; }
+.monitor-wide .monitor-visuals { width: 100%; max-width: 760px; justify-self: center; }
+.monitor-wide .monitor-shot { width: 100%; }
+.monitor-text blockquote { margin: 10px 0; padding: 10px 12px; border-left: 3px solid #ff9a36; border-radius: 0 7px 7px 0; background: #101c3866; line-height: 1.35; }
+@media (max-height: 550px) {
+  .monitor-wide .monitor-crop { max-height: 162px; }
+  .monitor-wide .monitor-copy p { line-height: 1.3; }
+  .monitor-wide .monitor-figure figcaption { margin-top: 4px; }
+}
