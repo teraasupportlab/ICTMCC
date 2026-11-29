@@ -1,0 +1,89 @@
+/* Verdiepte lessen TOPdesk en E-mail; de bestaande Academy-huisstijl blijft centraal. */
+article[data-lesson="2"] #content,
+article[data-lesson="3"] #content { font-size: clamp(15px, 1.7vw, 19px); }
+article[data-lesson="2"] h1,
+article[data-lesson="3"] h1 { font-size: clamp(22px, 2.65vw, 31px); }
+.academy23-lesson { display: grid; grid-template-columns: minmax(0, 1.08fr) minmax(0, 1fr); align-items: center; gap: 18px; min-height: 100%; }
+.academy23-copy, .academy23-visuals { min-width: 0; }
+.academy23-copy p { margin: 0 0 10px; line-height: 1.4; }
+.academy23-copy p:last-child { margin-bottom: 0; }
+.academy23-copy strong, .academy23-text strong { color: #fff1df; }
+.academy23-copy blockquote, .academy23-text blockquote { margin: 9px 0; padding: 9px 11px; border-left: 3px solid #ff9a36; border-radius: 0 7px 7px 0; background: #101c3866; line-height: 1.4; }
+.academy23-visuals { display: grid; gap: 12px; align-content: center; }
+.academy23-figure { min-width: 0; margin: 0; text-align: center; }
+.academy23-shot { display: block; width: 100%; padding: 0; overflow: hidden; line-height: 0; cursor: zoom-in; border: 1px solid #38e8ff; border-radius: 8px; background: #0e1b29; }
+.academy23-shot:focus-visible { outline: 3px solid #ff9a36; outline-offset: 3px; }
+.academy23-crop { display: block; width: 100%; height: auto; max-height: min(33vh, 260px); }
+.academy23-figure figcaption { font-size: 12px; line-height: 1.25; margin-top: 5px; color: #d8f5ff; }
+.academy23-wide { grid-template-columns: 1fr; align-content: center; gap: 12px; }
+.academy23-wide .academy23-copy p { margin-bottom: 6px; }
+.academy23-wide .academy23-visuals { width: 100%; max-width: 760px; justify-self: center; }
+.academy23-text { max-width: 80ch; }
+.academy23-text p { margin: 5px 0 10px; }
+.academy23-text li { margin: 6px 0; line-height: 1.4; }
+.academy23-text ol, .academy23-text ul { margin: 8px 0; padding-left: 24px; }
+.academy23-copy ul, .academy23-copy ol { margin: 8px 0; padding-left: 22px; }
+.academy23-copy li { margin: 4px 0; line-height: 1.3; }
+.academy23-text table { width: 100%; border-collapse: collapse; margin: 8px 0; font-size: 15px; }
+.academy23-text th, .academy23-text td { padding: 5px 8px; border: 1px solid #38e8ff66; text-align: center; }
+.academy23-text th { background: #176caa55; font-weight: 600; }
+.academy23-text th:first-child { text-align: left; }
+.academy23-text td { color: #fff1df; }
+article[data-lesson="2"] .choices,
+article[data-lesson="3"] .choices { gap: 7px; margin: 8px 0; }
+article[data-lesson="2"] .choices button,
+article[data-lesson="3"] .choices button { line-height: 1.25; padding: 7px 10px; }
+article[data-lesson="2"] .feedback,
+article[data-lesson="3"] .feedback { padding: 8px 10px; line-height: 1.3; }
+.academy23-exercise { margin-top: 10px; }
+.academy23-fields { display: grid; gap: 9px; }
+.academy23-field { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); align-items: center; gap: 12px; }
+.academy23-field select, .academy23-own-answer textarea { width: 100%; min-width: 0; font: inherit; color: #10243d; background: #f5fbff; border: 2px solid #a8d6ef; border-radius: 6px; padding: 7px 9px; }
+.academy23-field select:focus-visible, .academy23-own-answer textarea:focus-visible { outline: 3px solid #ff9a36; outline-offset: 1px; }
+.academy23-field select[aria-invalid="true"] { border-color: #ffb066; }
+.academy23-check { justify-self: start; margin-top: 2px; }
+.academy23-exercise-notice { padding: 8px 10px; border-left: 3px solid #ff9a36; border-radius: 5px; background: #10243d99; line-height: 1.3; }
+.academy23-exercise-notice[data-result="complete"] { border-left-color: #38e8ff; }
+.academy23-writing-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 14px; align-items: start; }
+.academy23-own-answer { display: grid; gap: 8px; }
+.academy23-write-label { font-weight: bold; font-size: 15px; }
+.academy23-own-answer textarea { resize: none; line-height: 1.35; height: 118px; }
+.academy23-own-answer button { font-size: 14px; line-height: 1.2; }
+.academy23-model { min-width: 0; min-height: 175px; padding: 10px 12px; border: 1px solid #38e8ff; border-radius: 8px; background: #10243d88; box-shadow: none; }
+.academy23-model h3 { font-size: 15px; margin: 0 0 7px; color: #ffcb9a; }
+.academy23-model p, .academy23-model li { font-size: 15px; line-height: 1.35; margin: 5px 0; }
+.academy23-model ul { margin: 5px 0 8px; padding-left: 18px; }
+.academy23-model small { font-size: 12px; line-height: 1.3; margin-top: 7px; }
+.academy23-model-text { white-space: pre-line; }
+.academy23-zoom-dialog { max-width: 96vw; max-height: 94vh; padding: 12px; color: #fff; background: #101c38; border: 1px solid #38e8ff; border-radius: 10px; box-shadow: 0 0 24px #0008; }
+.academy23-zoom-dialog::backdrop { background: #000b; }
+.academy23-zoom-dialog > button { display: block; margin: 0 0 10px auto; }
+.academy23-zoom-dialog .academy23-crop { width: 90vw; height: auto; max-height: calc(90vh - 85px); }
+@media (max-height: 550px) {
+  article[data-lesson="2"] #content, article[data-lesson="3"] #content { font-size: 16px; }
+  article[data-lesson="2"] h1, article[data-lesson="3"] h1 { font-size: 24px; }
+  .academy23-lesson { gap: 14px; }
+  .academy23-copy p { margin-bottom: 8px; line-height: 1.35; }
+  .academy23-copy blockquote, .academy23-text blockquote { margin: 7px 0; padding: 7px 9px; line-height: 1.35; }
+  .academy23-visuals { gap: 10px; }
+  .academy23-crop { max-height: 170px; }
+  .academy23-wide { gap: 9px; }
+  .academy23-wide .academy23-crop { max-height: 145px; }
+  .academy23-wide .academy23-copy p { line-height: 1.3; }
+  .academy23-figure figcaption { font-size: 11px; }
+  .academy23-text p, .academy23-text li { line-height: 1.35; }
+  .academy23-fields { gap: 7px; }
+  .academy23-field select { padding: 5px 7px; }
+  .academy23-own-answer textarea { height: 105px; font-size: 15px; }
+  .academy23-model { padding: 8px 10px; }
+  .academy23-model p, .academy23-model li { font-size: 14px; line-height: 1.3; }
+}
+@media (max-width: 720px) {
+  .academy23-lesson, .academy23-writing-grid { grid-template-columns: 1fr; align-content: start; gap: 10px; }
+  .academy23-visuals { max-width: 480px; width: 100%; margin: 0 auto; }
+  .academy23-field { grid-template-columns: 1fr; gap: 4px; }
+}
+/* Keep small controls at a useful size and give tall navigation crops enough height. */
+.academy23-figure { width: 100%; max-width: var(--academy23-shot-max, 100%); justify-self: center; }
+.academy23-tall .academy23-crop { max-height: min(44vh, 300px); }
+@media (max-height: 550px) { .academy23-tall .academy23-crop { max-height: 220px; } }
