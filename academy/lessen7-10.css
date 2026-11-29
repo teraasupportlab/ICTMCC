@@ -1,0 +1,51 @@
+/* Afrondende lessen: dezelfde Academy-huisstijl, uitsluitend les 7–10. */
+article[data-lesson="7"] #content,
+article[data-lesson="8"] #content,
+article[data-lesson="9"] #content,
+article[data-lesson="10"] #content { font-size: clamp(15px, 1.7vw, 19px); }
+article[data-lesson="7"] h1,
+article[data-lesson="8"] h1,
+article[data-lesson="9"] h1,
+article[data-lesson="10"] h1 { font-size: clamp(22px, 2.65vw, 31px); }
+article[data-lesson="7"] .choices,
+article[data-lesson="8"] .choices,
+article[data-lesson="9"] .choices,
+article[data-lesson="10"] .choices { gap: 7px; margin: 8px 0; }
+article[data-lesson="7"] .choices button,
+article[data-lesson="8"] .choices button,
+article[data-lesson="9"] .choices button,
+article[data-lesson="10"] .choices button { line-height: 1.25; padding: 7px 10px; }
+article[data-lesson="7"] .feedback,
+article[data-lesson="8"] .feedback,
+article[data-lesson="9"] .feedback,
+article[data-lesson="10"] .feedback { padding: 8px 10px; line-height: 1.3; }
+.completion-lesson .completion-portrait .academy23-crop { max-height: min(47vh, 310px); }
+.completion-lesson .completion-portrait .academy23-shot { background: #10243d55; }
+.completion-text code, .completion-lesson code { color: #fff1df; font-size: .95em; }
+.completion-text table caption { text-align: left; color: #ffcb9a; font-weight: bold; margin-bottom: 7px; }
+.completion-text td { text-align: left; }
+.completion-multiple .academy23-visuals { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: center; }
+.completion-multiple .academy23-crop { max-height: min(23vh, 160px); }
+@media (max-height: 550px) {
+  article[data-lesson="7"] #content,
+  article[data-lesson="8"] #content,
+  article[data-lesson="9"] #content,
+  article[data-lesson="10"] #content { font-size: 16px; }
+  article[data-lesson="7"] h1,
+  article[data-lesson="8"] h1,
+  article[data-lesson="9"] h1,
+  article[data-lesson="10"] h1 { font-size: 24px; }
+  .completion-lesson .completion-portrait .academy23-crop { max-height: 225px; }
+  .completion-multiple .academy23-crop,
+  .completion-multiple .completion-portrait .academy23-crop { max-height: 150px; }
+  /* Keep the empty-answer message visible without adding a full extra row. */
+  article[data-lesson="7"] .academy23-writing-grid + .academy23-exercise-notice,
+  article[data-lesson="8"] .academy23-writing-grid + .academy23-exercise-notice,
+  article[data-lesson="9"] .academy23-writing-grid + .academy23-exercise-notice,
+  article[data-lesson="10"] .academy23-writing-grid + .academy23-exercise-notice {
+    margin: 2px 0;
+    padding: 3px 8px;
+    font-size: 14px;
+    line-height: 1.3;
+  }
+}
