@@ -1,0 +1,16 @@
+/* Apparatuurregister: alleen les 6; bestaande huisstijl en oefenhulp blijven behouden. */
+article[data-lesson="6"] #content { font-size: clamp(15px, 1.7vw, 19px); }
+article[data-lesson="6"] h1 { font-size: clamp(22px, 2.65vw, 31px); }
+article[data-lesson="6"] .choices { gap: 7px; margin: 8px 0; }
+article[data-lesson="6"] .choices button { line-height: 1.25; padding: 7px 10px; }
+article[data-lesson="6"] .feedback { padding: 8px 10px; line-height: 1.3; }
+.registry-lesson .registry-portrait .academy23-crop { max-height: min(47vh, 310px); }
+.registry-lesson .registry-portrait .academy23-shot { background: #10243d55; }
+.registry-text code, .registry-lesson code { color: #fff1df; font-size: .95em; white-space: nowrap; }
+.registry-text table caption { text-align: left; color: #ffcb9a; font-weight: bold; margin-bottom: 7px; }
+.registry-text td { text-align: left; }
+@media (max-height: 550px) {
+  article[data-lesson="6"] #content { font-size: 16px; }
+  article[data-lesson="6"] h1 { font-size: 24px; }
+  .registry-lesson .registry-portrait .academy23-crop { max-height: 225px; }
+}
