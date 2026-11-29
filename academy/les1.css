@@ -1,0 +1,15 @@
+/* Introductieles: dezelfde Academy-huisstijl, alleen les 1. */
+article[data-lesson="1"] #content { font-size: clamp(15px, 1.7vw, 19px); }
+article[data-lesson="1"] h1 { font-size: clamp(22px, 2.65vw, 31px); }
+article[data-lesson="1"] .choices { gap: 7px; margin: 8px 0; }
+article[data-lesson="1"] .choices button { line-height: 1.25; padding: 7px 10px; }
+article[data-lesson="1"] .feedback { padding: 8px 10px; line-height: 1.3; }
+.intro-lesson .intro-portrait .academy23-crop { max-height: min(47vh, 310px); }
+.intro-lesson .intro-portrait .academy23-shot { background: #10243d55; }
+.intro-text .tour-link { font-size: 16px; }
+@media (max-height: 550px) {
+  article[data-lesson="1"] #content { font-size: 16px; }
+  article[data-lesson="1"] h1 { font-size: 24px; }
+  .intro-lesson .intro-portrait .academy23-crop { max-height: 225px; }
+  .intro-text .tour-link { padding: 7px 11px; }
+}
