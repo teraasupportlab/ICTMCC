@@ -1,0 +1,81 @@
+/* Alleen de telefonieles; de goedgekeurde huisstijl blijft centraal staan. */
+article[data-lesson="4"] #content { font-size: clamp(15px, 1.7vw, 19px); }
+article[data-lesson="4"] h1 { font-size: clamp(22px, 2.65vw, 31px); }
+.phone-lesson {
+  display: grid;
+  grid-template-columns: minmax(0, 1.08fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 18px;
+  min-height: 100%;
+}
+.phone-copy, .phone-visuals { min-width: 0; }
+.phone-copy p { margin: 0 0 10px; line-height: 1.4; }
+.phone-copy p:last-child { margin-bottom: 0; }
+.phone-copy strong, .phone-text strong { color: #fff1df; }
+.phone-copy blockquote {
+  margin: 9px 0;
+  padding: 9px 11px;
+  border-left: 3px solid #ff9a36;
+  border-radius: 0 7px 7px 0;
+  background: #101c3866;
+  line-height: 1.4;
+}
+.phone-visuals { display: grid; gap: 12px; align-content: center; }
+.phone-figure { min-width: 0; margin: 0; text-align: center; }
+.phone-shot {
+  display: block;
+  width: 100%;
+  padding: 0;
+  overflow: hidden;
+  line-height: 0;
+  cursor: zoom-in;
+  border: 1px solid #38e8ff;
+  border-radius: 8px;
+  background: #0e1b29;
+}
+.phone-shot:focus-visible { outline: 3px solid #ff9a36; outline-offset: 3px; }
+.phone-crop {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: min(33vh, 260px);
+}
+.phone-figure figcaption { font-size: 12px; line-height: 1.25; margin-top: 5px; color: #d8f5ff; }
+.phone-small-visual .phone-figure { width: 132px; justify-self: center; }
+.phone-text { max-width: 78ch; }
+.phone-text p { margin: 5px 0 10px; }
+.phone-text li { margin: 6px 0; line-height: 1.4; }
+.phone-text ol, .phone-text ul { margin: 8px 0; padding-left: 24px; }
+.phone-question p { margin: 5px 0 8px; }
+article[data-lesson="4"] .choices { gap: 7px; margin: 8px 0; }
+article[data-lesson="4"] .choices button { line-height: 1.25; padding: 7px 10px; }
+article[data-lesson="4"] .feedback { padding: 8px 10px; line-height: 1.3; }
+.phone-zoom-dialog {
+  max-width: 96vw;
+  max-height: 94vh;
+  padding: 12px;
+  color: #fff;
+  background: #101c38;
+  border: 1px solid #38e8ff;
+  border-radius: 10px;
+  box-shadow: 0 0 24px #0008;
+}
+.phone-zoom-dialog::backdrop { background: #000b; }
+.phone-zoom-dialog > button { display: block; margin: 0 0 10px auto; }
+.phone-zoom-dialog .phone-crop { width: 90vw; height: auto; max-height: calc(90vh - 85px); }
+@media (max-height: 550px) {
+  article[data-lesson="4"] #content { font-size: 16px; }
+  article[data-lesson="4"] h1 { font-size: 24px; }
+  .phone-lesson { gap: 14px; }
+  .phone-copy p { margin-bottom: 8px; line-height: 1.35; }
+  .phone-copy blockquote { margin: 7px 0; padding: 7px 9px; line-height: 1.35; }
+  .phone-visuals { gap: 10px; }
+  .phone-crop { max-height: 170px; }
+  .phone-figure figcaption { font-size: 11px; }
+  .phone-text p, .phone-text li { line-height: 1.35; }
+}
+@media (max-width: 720px) {
+  .phone-lesson { grid-template-columns: 1fr; align-content: start; gap: 10px; }
+  .phone-visuals { max-width: 480px; width: 100%; margin: 0 auto; }
+  .phone-small-visual .phone-figure { width: 95px; }
+}
