@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>ICTMCC · Bezoekersoplossingen</title>
+  <link rel="stylesheet" href="docent.css?v=20261130-docent1">
+  <link rel="stylesheet" href="docent-hub.css?v=20261130-docent1">
+</head>
+<body data-view="visitors">
+  <div class="screen-app">
+    <header class="topbar">
+      <div class="brand"><img src="../assets/ter-aa-logo.png" alt="Ter AA"><div><span class="overline">ICTMCC · Docentreferentie</span><strong>Bezoekersoplossingen</strong></div></div>
+      <nav class="top-actions" aria-label="Docentomgeving"><a class="top-link" href="index.html">Docentstart</a><a class="top-link" href="handleiding.html">Handleiding</a><a class="top-link" href="beoordeling.html">Beoordelen</a><a class="top-link" href="naslag.html">Naslag</a></nav>
+    </header>
+    <main class="workspace visitor-workspace">
+      <aside class="sidebar visitor-sidebar">
+        <h2>Vind een bezoeker</h2>
+        <form id="visitorFilters" class="visitor-filters" role="search" aria-label="Bezoekers zoeken">
+          <div><label for="visitorQuery">Naam of hulpvraag</label><div class="search-row"><input type="search" id="visitorQuery" autocomplete="off" placeholder="Bijvoorbeeld Máxima"><button id="clearFilters" type="button" aria-label="Alle filters wissen" title="Alle filters wissen">×</button></div></div>
+          <div class="select-row"><div><label for="deviceFilter">Apparaat</label><select id="deviceFilter"><option value="">Alle</option><option value="laptop">Laptop</option><option value="tablet">Tablet</option><option value="smartphone">Smartphone</option><option value="game_console">Spelconsole</option><option value="smartwatch">Smartwatch</option><option value="digital_video_camera">Videocamera</option><option value="laptop_or_tablet">Nog bevestigen</option></select></div><div><label for="scopeFilter">Dienstverlening</label><select id="scopeFilter"><option value="">Alle</option><option value="in_scope">Binnen SLA</option><option value="limited_business_access">Beperkt</option><option value="out_of_scope">Buiten SLA</option></select></div></div>
+        </form>
+        <p id="visitorCount" class="result-count" role="status" aria-live="polite"></p>
+        <nav id="visitorList" class="visitor-list" aria-label="Gevonden bezoekers"></nav>
+        <div class="list-pager"><button id="listPrev" type="button">Vorige</button><span id="listProgress"></span><button id="listNext" type="button">Volgende</button></div>
+      </aside>
+      <article id="casePanel" class="lesson-panel case-panel" aria-labelledby="caseName">
+        <header class="case-heading"><h1 id="caseName"></h1><div class="case-badges"><span id="caseScope" class="case-badge"></span><span id="casePriority" class="case-badge"></span></div></header>
+        <nav id="caseTabs" class="case-tabs" aria-label="Onderdelen van deze casus"><button type="button" data-section="casus">Casus</button><button type="button" data-section="vragen">Vragen</button><button type="button" data-section="oplossing">Oplossing</button><button type="button" data-section="sla">SLA</button><button type="button" data-section="ticket">Ticket</button><button type="button" data-section="beeld">Beeld</button></nav>
+        <div class="case-layout">
+          <aside class="case-portrait" aria-label="Afbeelding en gegevens van de bezoeker"><button id="portraitZoom" class="portrait-button" type="button" title="Afbeelding vergroten"><img id="caseImage" alt=""><span id="imageUnavailable" class="image-unavailable" hidden>Afbeelding niet beschikbaar. De casus blijft leesbaar.</span></button><p id="caseDevice" class="case-device"></p><p id="caseOwnership" class="case-meta"></p><button id="printCase" class="quiet" type="button">Afdrukken / PDF</button><button id="copyCaseLink" class="quiet" type="button">Link kopiëren</button></aside>
+          <section class="case-text" aria-labelledby="casePageTitle"><h2 id="casePageTitle" tabindex="-1"></h2><div id="caseBlocks" class="case-blocks"></div></section>
+        </div>
+        <footer class="case-footer"><button id="casePrev" type="button">Vorige</button><div class="case-jump"><label id="caseProgress" for="casePagePick">Pagina</label><select id="casePagePick" aria-label="Ga direct naar een pagina binnen dit onderdeel"></select></div><button id="caseNext" class="primary" type="button">Volgende</button></footer>
+      </article>
+      <section id="caseEmpty" class="lesson-panel case-empty" hidden><div><h1>Geen bezoekers gevonden</h1><p>Probeer een andere naam of wis de filters.</p><button id="resetEmpty" class="primary" type="button">Toon alle bezoekers</button></div></section>
+    </main>
+  </div>
+  <div id="caseNotice" class="docent-notice" role="status" aria-live="polite" hidden></div>
+  <dialog id="imageDialog" class="visitor-zoom" aria-labelledby="imageDialogTitle"><div class="dialog-heading"><h2 id="imageDialogTitle"></h2><button id="closeImageDialog" type="button">Sluiten</button></div><img id="zoomImage" alt=""></dialog>
+  <dialog id="linkDialog" class="link-fallback" aria-labelledby="linkDialogTitle"><div class="dialog-heading"><h2 id="linkDialogTitle">Kopieer de directe casuslink</h2><button id="closeLinkDialog" type="button">Sluiten</button></div><p>De link is geselecteerd. Gebruik Ctrl+C of de kopieerfunctie van je apparaat.</p><input id="caseLinkValue" type="text" readonly aria-label="Directe link naar deze casus"></dialog>
+  <div id="casePrint" class="print-document" aria-hidden="true"></div>
+  <noscript><p class="no-script">Schakel JavaScript in voor de zoekfunctie en oplossingen. Je kunt ook <a href="bestanden/casussen-volledig.txt">alle casussen als tekst openen</a>.</p></noscript>
+  <script src="bezoekers-data.js?v=20261130-docent1"></script>
+  <script src="bezoekers-core.js?v=20261130-docent1"></script>
+  <script src="bezoekers.js?v=20261130-docent1"></script>
+</body>
+</html>
